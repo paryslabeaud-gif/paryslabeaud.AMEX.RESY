@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parys LaBeaud — Resy Analyst, Lifecycle Marketing</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--rc:#e8472a;--rcl:#c73a20;--ab:#016FD0;--bk:#ffffff;--sb:#f7f4f0;--cb:#ffffff;--br:#e8e3dd;--wg:#7a7570;--cr:#1a1714;--muted:#5a5550}
+body{font-family:'DM Sans',sans-serif;background:var(--bk);color:var(--cr);line-height:1.65;font-size:15px}
+.hero{padding:44px 60px 40px;border-bottom:1px solid var(--br);background:#fff;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-80px;right:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(232,71,42,0.06) 0%,transparent 70%);pointer-events:none}
+.brand-row{display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap}
+.bp{padding:5px 13px;border-radius:4px;font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase}
+.rp{background:var(--rc);color:#fff}
+.ap{background:var(--ab);color:#fff}
+.plus{color:var(--wg);font-size:14px}
+.rp2{border:1px solid var(--br);color:var(--wg);padding:5px 13px;border-radius:4px;font-size:11px;letter-spacing:.04em;background:#fff}
+.hbadge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,71,42,0.07);border:1px solid rgba(232,71,42,0.2);border-radius:20px;padding:4px 12px;font-size:11px;font-weight:500;color:var(--rcl);letter-spacing:.04em;text-transform:uppercase;margin-bottom:16px}
+.hbadge span{width:5px;height:5px;background:var(--rc);border-radius:50%;display:inline-block}
+.hero h1{font-family:'Playfair Display',serif;font-size:34px;font-weight:600;line-height:1.15;color:#1a1714;margin-bottom:8px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--rc)}
+.hero-sub{font-size:13px;color:var(--wg);margin-bottom:20px;font-weight:300;letter-spacing:.02em}
+.hero-contact{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--wg)}
+.hero-contact a{color:var(--wg);text-decoration:none}
+.hero-contact a:hover{color:var(--rc)}
+section{padding:60px 60px;border-bottom:1px solid var(--br)}
+section:last-child{border-bottom:none}
+.sl{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--rc);margin-bottom:24px}
+h2{font-family:'Playfair Display',serif;font-size:30px;font-weight:600;color:#1a1714;line-height:1.25;margin-bottom:18px;letter-spacing:-.01em}
+.bt{font-size:15px;color:var(--muted);line-height:1.8;max-width:680px}
+.div{width:32px;height:2px;background:var(--rc);margin:20px 0 24px}
+.lbg{background:var(--sb)}
+.lgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:36px;border:1px solid var(--br);border-radius:8px;overflow:hidden}
+.ls{padding:24px 18px;border-right:1px solid var(--br);position:relative;background:#fff}
+.ls:last-child{border-right:none}
+.ls.act{background:rgba(232,71,42,0.04);border-right-color:rgba(232,71,42,0.15)}
+.snum{font-size:11px;color:var(--wg);font-weight:500;letter-spacing:.06em;margin-bottom:8px}
+.sname{font-size:13px;font-weight:500;color:var(--cr);margin-bottom:8px}
+.ls.act .sname{color:var(--rcl)}
+.sdesc{font-size:12px;color:var(--wg);line-height:1.6}
+.abadge{position:absolute;top:12px;right:12px;background:var(--rc);color:#fff;font-size:9px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:10px}
+.srow{display:flex;gap:0;margin-top:20px;border:1px solid var(--br);border-radius:8px;overflow:hidden;background:#fff}
+.sb2{flex:1;padding:24px 20px;border-right:1px solid var(--br);text-align:center}
+.sb2:last-child{border-right:none}
+.sn{font-family:'Playfair Display',serif;font-size:32px;font-weight:600;color:var(--rc);display:block;margin-bottom:6px}
+.sl2{font-size:12px;color:var(--wg);line-height:1.5}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.pc{background:var(--sb);border:1px solid var(--br);border-radius:8px;padding:24px 26px}
+.pcl{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--wg);margin-bottom:10px}
+.pc h3{font-size:15px;font-weight:500;color:var(--cr);margin-bottom:8px;line-height:1.4}
+.pc p{font-size:13px;color:var(--wg);line-height:1.7}
+.ps{display:inline-block;font-family:'Playfair Display',serif;font-size:28px;color:var(--rc);font-weight:600;margin-bottom:4px}
+.skbg{background:var(--sb)}
+.skmap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:32px}
+.ski{border-left:2px solid rgba(232,71,42,0.35);padding:4px 0 4px 16px}
+.skr{font-size:11px;color:var(--wg);text-transform:uppercase;letter-spacing:.06em;margin-bottom:3px}
+.skv{font-size:14px;font-weight:500;color:var(--cr)}
+.wrbg{background:#fff}
+blockquote{font-family:'Playfair Display',serif;font-size:22px;font-style:italic;color:#1a1714;line-height:1.55;border-left:3px solid var(--rc);padding-left:28px;margin:28px 0;max-width:640px}
+.ctas{background:var(--rc);padding:50px 60px}
+.ctas h2{color:#fff;font-size:28px;margin-bottom:10px;font-family:'Playfair Display',serif;font-weight:600}
+.ctas p{color:rgba(255,255,255,0.85);font-size:15px;max-width:500px;margin-bottom:24px}
+.ctai{display:flex;gap:28px;flex-wrap:wrap;font-size:14px;color:rgba(255,255,255,0.9)}
+.ctai strong{display:block;color:#fff;font-weight:500}
+ul.cl{list-style:none;margin-top:20px}
+ul.cl li{padding:10px 0 10px 20px;position:relative;font-size:14px;color:var(--muted);border-bottom:1px solid var(--br)}
+ul.cl li:last-child{border-bottom:none}
+ul.cl li::before{content:'→';position:absolute;left:0;color:var(--rc);font-size:12px;top:11px}
+@media(max-width:700px){.hero,section{padding:40px 24px}.lgrid{grid-template-columns:1fr 1fr}.pgrid,.skmap{grid-template-columns:1fr}.srow{flex-direction:column}.sb2{border-right:none;border-bottom:1px solid var(--br)}.hero h1{font-size:34px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="brand-row">
+    <div class="bp rp">Resy</div>
+    <span class="plus">×</span>
+    <div class="bp ap">American Express</div>
+    <div class="rp2">Analyst, Lifecycle Marketing</div>
+  </div>
+  <div class="hbadge"><span></span>Candidate Portfolio</div>
+  <h1>Parys <em>LaBeaud</em></h1>
+  <p class="hero-sub">B2B Lifecycle Marketing · Partner Education &amp; Retention · Go-to-Market Execution</p>
+  <p class="hero-sub" style="margin-bottom:0;font-size:12px;letter-spacing:.03em">Goldman Sachs (GreenSky) &nbsp;·&nbsp; Disney Media &amp; Entertainment</p>
+  <div class="hero-contact">
+    <a href="mailto:paryslabeaud@gmail.com">paryslabeaud@gmail.com</a>
+    <a href="https://www.linkedin.com/in/paryslabeaud">linkedin.com/in/paryslabeaud</a>
+    <span>504.400.0105</span>
+  </div>
+</header>
+
+<section>
+  <p class="sl">Who I Am</p>
+  <h2>The intersection of data, education,<br>and partner experience.</h2>
+  <div class="div"></div>
+  <p class="bt">I've spent my career helping partners understand programs well enough to actually want to be part of them — and then stay. At GreenSky (Goldman Sachs), I built the education strategy, content, and campaigns that translated complex financial products into clear, compelling value for B2B partners. I don't just execute campaigns — I identify the gaps in the partner journey, build the infrastructure to close them, and measure what moves the needle.</p>
+  <p class="bt" style="margin-top:16px">The Resy Analyst, Lifecycle Marketing role is a natural evolution of that work: same muscle, higher stakes, an industry I genuinely love.</p>
+  <ul class="cl" style="max-width:640px">
+    <li>Proactive gap-finder — I build the reporting to surface problems before they become visible</li>
+    <li>Cross-functional by instinct — Sales, Product, Marketing, and Compliance have all been in my orbit simultaneously</li>
+    <li>Platform builder — led end-to-end Seismic implementation achieving 87% adoption in 3 months across 100+ users</li>
+    <li>Data storyteller — I translate behavioral insights into campaigns and content, not just slide decks</li>
+    <li>Restaurant obsessed — hospitality is where I live outside of work too</li>
+  </ul>
+</section>
+
+<section class="lbg">
+  <p class="sl">My Research</p>
+  <h2>The Resy B2B Partner Lifecycle</h2>
+  <div class="div"></div>
+  <p class="bt">The Resy B2B lifecycle is about transforming a new venue into a fully activated, high-performing network partner who drives Amex Card Member spend and stays long-term. Every stage of that journey is an opportunity to deliver value — and every stage is where I operate.</p>
+  <div class="lgrid">
+    <div class="ls">
+      <div class="snum">01</div>
+      <div class="sname">Acquisition</div>
+      <div class="sdesc">Attracting new restaurant partners through digital channels, sales outreach, and the Resy + Amex value proposition</div>
+    </div>
+    <div class="ls">
+      <div class="snum">02</div>
+      <div class="sname">Onboarding</div>
+      <div class="sdesc">Educating partners on the platform, activating ResyOS, and linking Amex acceptance to unlock Card Member benefits</div>
+    </div>
+    <div class="ls">
+      <div class="snum">03</div>
+      <div class="sname">Engagement</div>
+      <div class="sdesc">Driving adoption of marketing programs — Amex Maps, Member Week, Small Business Saturday, Resy Editorial features</div>
+    </div>
+    <div class="ls">
+      <div class="snum">04</div>
+      <div class="sname">Retention</div>
+      <div class="sdesc">Using behavioral data and segmentation to identify churn risk and deliver targeted, value-driven lifecycle campaigns</div>
+    </div>
+    <div class="ls">
+      <div class="snum">05</div>
+      <div class="sname">Advocacy</div>
+      <div class="sdesc">Turning active partners into champions through editorial features, event programming, and Resy community moments</div>
+    </div>
+  </div>
+  <div class="srow">
+    <div class="sb2"><span class="sn">$7B+</span><div class="sl2">Amex Card Member spend at Resy restaurants in 2024</div></div>
+    <div class="sb2"><span class="sn">3.8×</span><div class="sl2">More reservations from Amex Card Members vs. non-Amex</div></div>
+    <div class="sb2"><span class="sn">10K+</span><div class="sl2">Restaurant partners in the Resy network</div></div>
+    <div class="sb2"><span class="sn">65%+</span><div class="sl2">Resy users who have made multiple reservations</div></div>
+  </div>
+  <p style="font-size:11px;color:var(--wg);margin-top:10px">Sources: Resy / American Express public data, 2024–2026</p>
+</section>
+
+<section>
+  <p class="sl">Proof of Work</p>
+  <h2>Where I've done this before</h2>
+  <div class="div"></div>
+  <div class="pgrid">
+    <div class="pc">
+      <div class="pcl">Platform Adoption</div>
+      <span class="ps">87%</span>
+      <h3>Seismic adoption in 3 months</h3>
+      <p>Led end-to-end implementation of a centralized marketing enablement platform across 100+ users and 7+ teams — built for segmented content distribution and scalable go-to-market execution. Same muscle needed for Resy partner marketing toolkits.</p>
+    </div>
+    <div class="pc">
+      <div class="pcl">Data-Driven Retention</div>
+      <span class="ps">Gong AI</span>
+      <h3>Behavioral analysis → lifecycle action</h3>
+      <p>Leveraged AI-driven analysis of partner interactions to identify engagement gaps and churn signals — translating findings into targeted lifecycle campaigns and process improvements. Directly applicable to Resy partner retention strategy.</p>
+    </div>
+    <div class="pc">
+      <div class="pcl">Cross-Functional Execution</div>
+      <span class="ps">4+</span>
+      <h3>Teams aligned simultaneously</h3>
+      <p>Partnered with Marketing, Product, Compliance, and Analytics to deliver consistent, value-aligned messaging across every stage of the partner journey — mirroring Resy's need to align Sales, Partner Success, Product, and Marketing.</p>
+    </div>
+    <div class="pc">
+      <div class="pcl">Partner Education</div>
+      <span class="ps">GTM</span>
+      <h3>Education strategy that drives adoption</h3>
+      <p>Managed the full lifecycle of partner-facing education content and campaigns — turning complex program details into compelling value that converted partner interest into long-term engagement and business growth.</p>
+    </div>
+  </div>
+</section>
+
+<section class="skbg">
+  <p class="sl">Direct Alignment</p>
+  <h2>What you need → what I bring</h2>
+  <div class="div"></div>
+  <div class="skmap">
+    <div class="ski"><div class="skr">You need</div><div class="skv">Retention marketing experience</div></div>
+    <div class="ski"><div class="skr">I bring</div><div class="skv">3+ years B2B partner lifecycle &amp; retention campaigns</div></div>
+    <div class="ski" style="border-left-color:rgba(1,111,208,0.35)"><div class="skr">Tools</div><div class="skv">Gong, Seismic, Salesforce, Power BI, SQL</div></div>
+
+    <div class="ski"><div class="skr">You need</div><div class="skv">Data → actionable insights</div></div>
+    <div class="ski"><div class="skr">I bring</div><div class="skv">Behavioral analysis, KPI reporting, executive narratives</div></div>
+    <div class="ski" style="border-left-color:rgba(1,111,208,0.35)"><div class="skr">Tools</div><div class="skv">Tableau, Power BI, Excel, Gong AI</div></div>
+
+    <div class="ski"><div class="skr">You need</div><div class="skv">Cross-functional collaboration</div></div>
+    <div class="ski"><div class="skr">I bring</div><div class="skv">Sales, Product, Compliance, Marketing — simultaneously</div></div>
+    <div class="ski" style="border-left-color:rgba(1,111,208,0.35)"><div class="skr">Style</div><div class="skv">Proactive communicator, no silos</div></div>
+
+    <div class="ski"><div class="skr">You need</div><div class="skv">Operational rigor &amp; campaign execution</div></div>
+    <div class="ski"><div class="skr">I bring</div><div class="skv">Full content lifecycle from development → compliant deployment</div></div>
+    <div class="ski" style="border-left-color:rgba(1,111,208,0.35)"><div class="skr">Proven</div><div class="skv">87% platform adoption in 90 days</div></div>
+
+    <div class="ski"><div class="skr">You need</div><div class="skv">SaaS / technology background</div></div>
+    <div class="ski"><div class="skr">I bring</div><div class="skv">FinTech SaaS + Disney media tech operations</div></div>
+    <div class="ski" style="border-left-color:rgba(1,111,208,0.35)"><div class="skr">Bonus</div><div class="skv">Harvard ManageMentor PM Certification</div></div>
+  </div>
+</section>
+
+<section class="wrbg">
+  <p class="sl">Why Resy</p>
+  <h2>Personal meets professional</h2>
+  <div class="div"></div>
+  <blockquote>"I believe the best hospitality — in a restaurant or in a partnership — is when someone feels genuinely seen and valued. That's what I build."</blockquote>
+  <p class="bt">Restaurants aren't just an industry to me — they're where culture lives. The way a great dining experience is architected, from the first reservation to the last course, is the same attention to intentional craft I bring to every partner touchpoint I design.</p>
+  <p class="bt" style="margin-top:14px">Resy sits at the exact intersection of technology, hospitality, and meaningful partner relationships. The mission to power the world's best restaurants — backed by American Express's network and Card Member loyalty — is one I'd wake up early for. When you're passionate about the space you're in, putting in that extra effort isn't extra. It's just how you work.</p>
+  <p class="bt" style="margin-top:14px">This isn't a pivot. This is the role my entire career has been pointing toward.</p>
+</section>
+
+<section class="ctas">
+  <h2>Let's talk.</h2>
+  <p>I'd love to walk through how my experience maps to the Resy partner lifecycle — and what I'd prioritize in the first 90 days.</p>
+  <div class="ctai">
+    <div><strong>Parys LaBeaud</strong>paryslabeaud@gmail.com</div>
+    <div><strong>Phone</strong>504.400.0105</div>
+    <div><strong>LinkedIn</strong>linkedin.com/in/paryslabeaud</div>
+  </div>
+</section>
+
+</body>
+</html>
